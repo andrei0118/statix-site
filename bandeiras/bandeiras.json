@@ -1,0 +1,168 @@
+{
+ "largura": 40,
+ "estados": {
+  "AC": {
+   "arquivo": "AC.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bandeira_do_Acre.svg",
+   "titulo": "File:Bandeira do Acre.svg",
+   "bytes": 563
+  },
+  "AL": {
+   "arquivo": "AL.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bandeira_de_Alagoas.svg",
+   "titulo": "File:Bandeira de Alagoas.svg",
+   "bytes": 902
+  },
+  "AM": {
+   "arquivo": "AM.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bandeira_do_Amazonas.svg",
+   "titulo": "File:Bandeira do Amazonas.svg",
+   "bytes": 720
+  },
+  "AP": {
+   "arquivo": "AP.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bandeira_do_Amap%C3%A1.svg",
+   "titulo": "File:Bandeira do Amapá.svg",
+   "bytes": 537
+  },
+  "BA": {
+   "arquivo": "BA.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bandeira_da_Bahia.svg",
+   "titulo": "File:Bandeira da Bahia.svg",
+   "bytes": 497
+  },
+  "CE": {
+   "arquivo": "CE.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bandeira_do_Cear%C3%A1.svg",
+   "titulo": "File:Bandeira do Ceará.svg",
+   "bytes": 989
+  },
+  "DF": {
+   "arquivo": "DF.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bandeira_do_Distrito_Federal_%28Brasil%29.svg",
+   "titulo": "File:Bandeira do Distrito Federal.svg",
+   "bytes": 599
+  },
+  "ES": {
+   "arquivo": "ES.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bandeira_do_Esp%C3%ADrito_Santo.svg",
+   "titulo": "File:Bandeira do Espírito Santo.svg",
+   "bytes": 489
+  },
+  "GO": {
+   "arquivo": "GO.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/b/be/Flag_of_Goi%C3%A1s.svg",
+   "titulo": "File:Bandeira de Goiás.svg",
+   "bytes": 542
+  },
+  "MA": {
+   "arquivo": "MA.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bandeira_do_Maranh%C3%A3o.svg",
+   "titulo": "File:Bandeira do Maranhão.svg",
+   "bytes": 593
+  },
+  "MG": {
+   "arquivo": "MG.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bandeira_de_Minas_Gerais.svg",
+   "titulo": "File:Bandeira de Minas Gerais.svg",
+   "bytes": 861
+  },
+  "MS": {
+   "arquivo": "MS.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bandeira_de_Mato_Grosso_do_Sul.svg",
+   "titulo": "File:Bandeira de Mato Grosso do Sul.svg",
+   "bytes": 467
+  },
+  "MT": {
+   "arquivo": "MT.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bandeira_de_Mato_Grosso.svg",
+   "titulo": "File:Bandeira de Mato Grosso.svg",
+   "bytes": 951
+  },
+  "PA": {
+   "arquivo": "PA.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bandeira_do_Par%C3%A1.svg",
+   "titulo": "File:Bandeira do Pará.svg",
+   "bytes": 857
+  },
+  "PB": {
+   "arquivo": "PB.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/2/20/Bandeira_da_Para%C3%ADba_%281907%29.svg",
+   "titulo": "File:Bandeira da Paraíba (1907).svg",
+   "bytes": 1067
+  },
+  "PE": {
+   "arquivo": "PE.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bandeira_de_Pernambuco.svg",
+   "titulo": "File:Bandeira de Pernambuco.svg",
+   "bytes": 923
+  },
+  "PI": {
+   "arquivo": "PI.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/3/33/Bandeira_do_Piau%C3%AD.svg",
+   "titulo": "File:Bandeira do Piauí.svg",
+   "bytes": 655
+  },
+  "PR": {
+   "arquivo": "PR.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bandeira_do_Paran%C3%A1.svg",
+   "titulo": "File:Bandeira do Paraná.svg",
+   "bytes": 1778
+  },
+  "RJ": {
+   "arquivo": "RJ.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bandeira_do_estado_do_Rio_de_Janeiro.svg",
+   "titulo": "File:Bandeira do estado do Rio de Janeiro.svg",
+   "bytes": 1221
+  },
+  "RN": {
+   "arquivo": "RN.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bandeira_do_Rio_Grande_do_Norte.svg",
+   "titulo": "File:Bandeira do Rio Grande do Norte.svg",
+   "bytes": 1051
+  },
+  "RO": {
+   "arquivo": "RO.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bandeira_de_Rond%C3%B4nia.svg",
+   "titulo": "File:Bandeira de Rondônia.svg",
+   "bytes": 677
+  },
+  "RR": {
+   "arquivo": "RR.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bandeira_de_Roraima.svg",
+   "titulo": "File:Bandeira de Roraima.svg",
+   "bytes": 765
+  },
+  "RS": {
+   "arquivo": "RS.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bandeira_do_Rio_Grande_do_Sul.svg",
+   "titulo": "File:Bandeira do Rio Grande do Sul.svg",
+   "bytes": 1171
+  },
+  "SC": {
+   "arquivo": "SC.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bandeira_de_Santa_Catarina.svg",
+   "titulo": "File:Bandeira de Santa Catarina.svg",
+   "bytes": 1367
+  },
+  "SE": {
+   "arquivo": "SE.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bandeira_de_Sergipe.svg",
+   "titulo": "File:Bandeira de Sergipe.svg",
+   "bytes": 493
+  },
+  "SP": {
+   "arquivo": "SP.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bandeira_do_estado_de_S%C3%A3o_Paulo.svg",
+   "titulo": "File:Bandeira do estado de São Paulo.svg",
+   "bytes": 883
+  },
+  "TO": {
+   "arquivo": "TO.png",
+   "fonte": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bandeira_do_Tocantins.svg",
+   "titulo": "File:Bandeira do Tocantins.svg",
+   "bytes": 852
+  }
+ },
+ "falhas": []
+}
