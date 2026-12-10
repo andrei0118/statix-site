@@ -72,7 +72,7 @@ button{font-family:inherit}
 .context{border:1px solid var(--line);background:linear-gradient(90deg,rgba(18,38,31,.96),rgba(12,27,22,.9));border-radius:10px;padding:10px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:10.5px;color:var(--text2)}
 .context .lab{font-family:var(--mono);font-size:8px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-right:2px}
 .context .push{margin-left:auto}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
 .kpi{position:relative;border:1px solid var(--line);background:linear-gradient(160deg,rgba(18,38,31,.92),rgba(11,24,20,.96));border-radius:11px;padding:11px 12px;min-height:92px;overflow:hidden}
 .kpi:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(94,234,212,.35),transparent)}
 .kpi .top{display:flex;align-items:center;justify-content:space-between;gap:8px}
@@ -335,7 +335,7 @@ body{background:#f8f9fa!important;color:#1f1f1f}
     <div class="hero">
       <div>
         <h1>Minha Empresa</h1>
-        <div class="sub">Onde você vende, onde pode crescer e o que fazer hoje — com a fonte oficial ao lado de cada número.</div>
+        <div class="sub">O que fazer hoje, com evidência oficial. Expansão e compradores ficam em Onde Vender.</div>
       </div>
       <div class="right">
         <span class="chip teal"><span class="dot"></span> perfil completo</span>
@@ -356,11 +356,7 @@ body{background:#f8f9fa!important;color:#1f1f1f}
         <div class="num">R$ 611,5<em>mil</em></div>
         <div class="foot">38 contratos · 17 órgãos · desde dez/2024</div>
         </div>
-      <div class="kpi">
-        <div class="top"><span class="lab">Território</span><span class="delta">3 UFs</span></div>
-        <div class="num">3<em>estados</em></div>
-        <div class="foot">SP concentra 93,6% do valor histórico</div>
-        </div>
+      
       <div class="kpi">
         <div class="top"><span class="lab">Vencendo em 180 dias</span><span class="delta warn">atenção</span></div>
         <div class="num">R$ 14,1<em>mil</em></div>
@@ -417,28 +413,9 @@ body{background:#f8f9fa!important;color:#1f1f1f}
           </div>
         </section>
 
-        <section class="card hoverlift">
-          <div class="card-h"><span class="num">03</span><h2>Onde você pode crescer</h2><span class="sub">top 3 próxima das suas praças</span><span class="actions"><a class="link">ver ranking completo</a></span></div>
-          <div class="card-b">
-            <div class="cities">
-              <div class="city"><div class="c"><b>Sete Lagoas</b><span>MG</span></div><div class="n">R$ 3,6<em>mi</em></div><div class="why">3 órgãos compraram pneus · nenhum fornecedor recorrente</div><div class="cta"><span>2ª maior demanda</span><a>abrir →</a></div></div>
-              <div class="city"><div class="c"><b>Divinópolis</b><span>MG</span></div><div class="n">R$ 3,1<em>mi</em></div><div class="why">edital de recapagem encerra em 6 dias · 3 compradores</div><div class="cta"><span>janela aberta</span><a>abrir →</a></div></div>
-              <div class="city"><div class="c"><b>Ribeirão Preto</b><span>SP</span></div><div class="n">R$ 2,6<em>mi</em></div><div class="why">7 compras em 24m · sem fornecedor recorrente</div><div class="cta"><span>próxima praça</span><a>abrir →</a></div></div>
-            </div>
-            <div style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:8px;color:var(--muted)"><span class="chip amber" style="font-size:7px;padding:2px 5px">dados de exemplo</span> os três primeiros de uma lista de 61 — a lista real usa o território salvo em Minha conta.</div>
-          </div>
-        </section>
+        
 
-        <section class="card hoverlift">
-          <div class="card-h"><span class="num">04</span><h2>Quem compra de você</h2><span class="sub">órgãos e canais institucionais</span><span class="actions"><a class="link">ver todos</a></span></div>
-          <div class="card-b" style="padding-top:4px">
-            <div class="comprador"><div><b>Secretaria de Infraestrutura e Meio Ambiente</b><small>São Paulo · SP · 2 contratos · último em 11/09/2025</small></div><span class="email">licitacoes@infraestrutura.sp.gov.br</span><button class="mini-btn">ficha</button></div>
-            <div class="comprador"><div><b>Secretaria da Segurança Pública</b><small>São Paulo · SP · 4 contratos · último em 20/05/2026</small></div><span class="email">compras@ssp.sp.gov.br</span><button class="mini-btn">ficha</button></div>
-            <div class="comprador"><div><b>Município de Miracatu</b><small>Miracatu · SP · 10 contratos · último em 15/07/2026</small></div><span class="email miss">e-mail não publicado</span><button class="mini-btn">pedir por LAI</button></div>
-            <div class="comprador"><div><b>Fundação Universidade Estadual de MS</b><small>Campo Grande · MS · 1 contrato · último em 28/08/2026</small></div><span class="email">compras@uems.br</span><button class="mini-btn">ficha</button></div>
-          </div>
-          <div style="padding:0 12px 10px;font-size:8px;line-height:1.45;color:var(--muted)">Só canal institucional verificado. Sem nome, CPF ou e-mail pessoal — decisão de produto e LGPD. <a class="link">entender</a></div>
-        </section>
+        
       </div>
 
       <div class="col">
@@ -473,27 +450,13 @@ body{background:#f8f9fa!important;color:#1f1f1f}
           <div class="agent-note">Respostas com fonte oficial. O agente não inventa: quando não há evidência, diz “não consta”.<br><span style="color:#f6bd63">Prévia visual · dados de exemplo para as oportunidades.</span></div>
         </section>
 
-        <section class="sidecard">
-          <h3>Cobertura do seu perfil</h3>
-          <div class="ring">
-            <div class="donut"><b>68%</b></div>
-            <div class="rlab"><b>1.510 municípios cobertos</b>17.017 contratos com item compatível no território<br><span style="color:var(--teal)">como calculamos →</span></div>
-          </div>
-        </section>
+        
 
-        <section class="sidecard">
-          <h3>Última coleta</h3>
-          <div style="display:flex;flex-direction:column;gap:5px;font-size:8.5px;color:var(--muted)">
-            <div style="display:flex;justify-content:space-between"><span>PNCP · contratos</span><b style="color:var(--text2);font-weight:500">09/12 · 06:12</b></div>
-            <div style="display:flex;justify-content:space-between"><span>PNCP · editais</span><b style="color:var(--text2);font-weight:500">10/12 · 06:12</b></div>
-            <div style="display:flex;justify-content:space-between"><span>Receita · ficha CNPJ</span><b style="color:var(--text2);font-weight:500">11/2026</b></div>
-            <div style="display:flex;justify-content:space-between"><span>Malha IBGE</span><b style="color:var(--text2);font-weight:500">2022</b></div>
-          </div>
-        </section>
+        
       </div>
     </div>
 
-    <div class="footer"><span>Fonte: PNCP · Receita Federal · IBGE.</span><span>Protótipo visual — números de mercado marcados como exemplo; contratos e compradores da JB Pneus são reais.</span><span class="push">Sobre os dados</span><span>v0.1 · 10/12/2026</span></div>
+    <div class="footer"><span>Fonte: PNCP · Receita Federal · IBGE. Cobertura e frescor no topo.</span><span>Protótipo visual — números de mercado marcados como exemplo; contratos e compradores da JB Pneus são reais.</span><span class="push">Sobre os dados</span><span>v0.1 · 10/12/2026</span></div>
   </main>
 </div>
 
